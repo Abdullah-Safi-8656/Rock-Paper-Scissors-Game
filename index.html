@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rock Paper Scissors Game</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <p class="Title">Rock Paper Scissors Game</p>
+
+  <div class="moves-container">
+    <button onclick="plyerGame('Rock')" class="move-btn" aria-label="Play Rock">
+      <img src="rock-emoji.png" alt="rock" />
+    </button>
+
+    <button onclick="plyerGame('Paper')" class="move-btn" aria-label="Play Paper">
+      <img src="paper-emoji.png" alt="paper" />
+    </button>
+
+    <button onclick="plyerGame('Scissors')" class="move-btn" aria-label="Play Scissors">
+      <img src="scissors-emoji.png" alt="scissors" />
+    </button>
+  </div>
+
+  <p class="js-moves"></p>
+  <p class="js-result"></p>
+  <p class="js-score score"></p>
+
+  <button onclick="
+    score.wins = 0;
+    score.losses = 0;
+    score.ties = 0;
+    localStorage.removeItem('score');
+    UpdateScore();
+    document.querySelector('.js-result').innerHTML = '';
+    document.querySelector('.js-moves').innerHTML = '';
+  " class="reset-score-btn">Reset Score</button>
+
+  <div class="footer-text">Made by Abdullah Safi © 2025</div>
+
+  <script src="safi.js"></script>
+
+</body>
+</html>
